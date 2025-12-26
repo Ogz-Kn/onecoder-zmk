@@ -1,0 +1,10 @@
+/ {
+    encoder {
+        compatible = "zmk,rotary-encoder";
+        label = "ENCODER_1";
+
+        rotate_cw = <&kp UP>;
+        rotate_ccw = <&kp DOWN>;
+        press = <&kp ENTER>;
+    };
+};

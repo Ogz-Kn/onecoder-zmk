@@ -1,0 +1,11 @@
+/ {
+    encoder_1: encoder@0 {
+        compatible = "zmk,rotary-encoder";
+        label = "ENCODER_1";
+
+        clockwise-gpio = <&gpio D3 0>;
+        counterclockwise-gpio = <&gpio D4 0>;
+        switch-gpio = <&gpio D5 0>;
+        debounce-interval-ms = <5>;
+    };
+};
